@@ -42,7 +42,7 @@ I'm a QA Automation Engineer who tests web, mobile and API-driven products for s
 <div align="center">
 
 **Automation**<br/>
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=selenium,postman,jenkins,githubactions&theme=dark" alt="Automation Tools" />
 </p>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
