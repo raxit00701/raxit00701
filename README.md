@@ -127,10 +127,18 @@ I'm a QA Automation Engineer who tests web, mobile and API-driven products for s
 
 ## 📊 GitHub activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=raxit00701&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github" alt="GitHub stats"/>
-  <img height="170" src="https://streak-stats.demolab.com/?user=raxit00701&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
-</p>
+<div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
+  <img
+    height={170}
+    src="https://github-readme-stats.vercel.app/api?username=raxit00701&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github"
+    alt="GitHub stats"
+  />
+  <img
+    height={170}
+    src="https://streak-stats.demolab.com/?user=raxit00701&theme=tokyonight&hide_border=true&background=0d1117"
+    alt="GitHub streak"
+  />
+</div>
 
 <br/>
 
